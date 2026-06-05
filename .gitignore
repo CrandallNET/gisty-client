@@ -1,0 +1,11 @@
+# Keep the real local config file out of version control while still allowing
+# the checked-in example file to document the supported YAML structure.
+gisty.yaml
+
+# Ignore workspace-local Go caches created during formatting, builds, and test
+# runs so local tool state does not pollute `git status`.
+.gocache/
+.gomodcache/
+
+# Ignore binary
+gisty

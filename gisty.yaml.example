@@ -1,0 +1,12 @@
+# gisty loads configuration from ./gisty.yaml first, then from
+# $HOME/.config/gisty/gisty.yaml, then from $HOME/.gisty.yaml.
+#
+# Copy the keys you want into one of those files. Command-line flags such as
+# -u/--url still override the configured values for a single invocation.
+
+# Override the default Gisty service base URL.
+url: https://gisty.link
+
+# Override the PNG rendered in the root help output. Relative paths are
+# resolved relative to the config file that declares them.
+png_file: Rackspace.png
