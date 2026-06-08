@@ -85,6 +85,7 @@ func newRootCommand(ctx context.Context, cfg *runtimeConfig) *cobra.Command {
 		Use:   "gisty",
 		Short: "CLI client for " + cfg.baseURL,
 		Long: strings.TrimSpace(fmt.Sprintf(`
+		
 gisty is a CLI client for %s.
 
 It uploads text content with "gisty put" and retrieves raw content with

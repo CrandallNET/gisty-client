@@ -2,7 +2,7 @@
 
 `gisty` is a small CLI client for [https://gisty.link](https://gisty.link).
 
-![happy.png|200](happy.png)
+![Gisty CLI|200](gisty.png)
 
 It uploads text content with `gisty put` and retrieves raw content with
 `gisty get`.
@@ -141,4 +141,3 @@ png_file: Rackspace.png
 PNG image paths are resolved relative to the config file that declares them.
 
 Command-line flags still override config values for a single invocation. In particular, `-u` / `--url` always overrides a configured `url`.
-
